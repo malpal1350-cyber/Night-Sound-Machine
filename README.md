@@ -28,6 +28,7 @@ Features:
 - Sound Circle (be able to upload your own sounds for users to use, coming in a future update)
 - Reminders
 - Notes
+- Calendar
 - Nightlight with a few modes
 
 Note when downloading. There is a PWA option, [which is linked](https://night-machine--malpal1350.replit.app/), so you can download directly from the browser. If you just use it on the website and don't download it, you will have reliability issues due to strict browser limits, especially for audio, so use it in the browser for testing only. If, for some reason, you can't download from the browser (only browsers like Chrome and Chromium support PWA downloading), you can download the ZIP file.
