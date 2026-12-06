@@ -31,7 +31,7 @@ Features:
 - Calendar
 - Nightlight with a few modes
 
-Note when downloading. There is a PWA option, [which is linked](https://night-machine--malpal1350.replit.app/), so you can download directly from the browser. If you just use it on the website and don't download it, you will have reliability issues due to strict browser limits, especially for audio, so use it in the browser for testing only. If, for some reason, you can't download from the browser (only browsers like Chrome and Chromium support PWA downloading), you can download the ZIP file.
+Note when downloading. There is a PWA option, [which is linked](https://night-machine--malpal1350.replit.app/), so you can download directly from the browser. If you just use it on the website and don't download it, you will have reliability issues due to strict browser limits, especially for audio, so use it in the browser for testing only. If for some reason you can't download from the browser (only browsers like Chrome and Chromium support PWA downloading), you can download the ZIP file.
 
 To start, create groups, upload audio files, adjust group settings and profiles, and click Start. You can even use this as a regular audio player. And there are many other features, like an alarm. Enjoy!!
 
@@ -49,21 +49,25 @@ You can have your session start manually, with a timer, or at a specific time. T
 
 [Website Link for PWA Downloading: https://night-machine--malpal1350.replit.app/](https://night-machine--malpal1350.replit.app/)
 
-My setup: I have a Raspberry Pi 5 with 4GB of RAM and 128GB of storage running ubuntu os. I use a 7-inch screen made for Raspberry Pi 5 touchscreen (I don't recommend getting a screen smaller than 7 in), and if I need to, I have a wireless mouse & keyboard combo I can quickly pull out of my nightstand if I need it.
+My setup: I have a Raspberry Pi 5 with 4GB of RAM and 128GB of storage running ubuntu os. I use a 7-inch touchscreen made for Raspberry Pi 5 (I don't recommend getting a screen smaller than 7 in), and if I need to, I have a wireless mouse & keyboard combo I can quickly pull out if I need it.
 
 FAQ:
 
 Q: Can I leave my os on power saver mode?
 
-A: Yes, and you should, to keep power consumption low if this app is what you mainly use your device/pi for.
+A: Yes, if you want to keep power consumption low and this app is what you mainly use your device/pi for.
 
 Q: Can I back up my data?
 
-A: Yes, in app settings you can back up all your data or backup groups and stuff to share your setup with others without sharing session data.
+A: Yes, in app settings you can back up all your data or backup groups and stuff to share your setup with others without sharing session data and other more private info.
 
 Q: How do I get rid of the music controls on the home menu and screen saver?
 
 A: Once music has stopped playing, the music controls auto-hide after 5 Minutes.
+
+Q: Why does music keep playing after the timer finishes?
+
+A: Unlike many other music players this one let's the current song finish to not ruin the mood.
 
 Q: How do I trigger a mood?
 
@@ -73,9 +77,7 @@ A: Click the audio wave in the home menu, then select a mood you created, and th
 
 
 
--- HERE ARE SOME EXTRA INSTRUCTIONS FOR INSTALLING THE APP IF YOU DO NOT CHOOSE TO GO TO THE PWA ROUTE AND WANT AN ACTUAL APP --
-
-Here is a README-ready section for users who download the source ZIP instead of installing the PWA.
+-- HERE ARE SOME EXTRA INSTRUCTIONS FOR INSTALLING THE APP IF YOU DO NOT CHOOSE TO GO TO THE PWA ROUTE --
 
 Important: The current root pnpm-workspace.yaml excludes Windows versions of some build dependencies. Those exclusions must be removed before advertising Windows support for the source ZIP.
 
